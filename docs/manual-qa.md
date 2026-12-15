@@ -5,7 +5,7 @@
 Recommended local vault:
 
 ```text
-/Users/viggomeesters/Dev/obsidian-test-vault
+~/Dev/obsidian-test-vault
 ```
 
 ## Fixture Setup
