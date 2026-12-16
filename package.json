@@ -5,8 +5,8 @@
   "main": "main.js",
   "type": "module",
   "scripts": {
-    "dev": "node esbuild.config.mjs",
-    "build": "npm run typecheck && node esbuild.config.mjs production",
+    "dev": "node scripts/build.mjs --dev",
+    "build": "tsc --noEmit && node scripts/build.mjs",
     "typecheck": "tsc -noEmit -skipLibCheck",
     "lint": "eslint .",
     "test": "npm run build && node scripts/smoke-test.mjs && node scripts/queue-regression-test.mjs",
